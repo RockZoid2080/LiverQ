@@ -1,0 +1,584 @@
+p_fibrosis,p_masld,p_viral_hep,rf_cholestatic,rf_cholestatic_pbc,rf_young_injury,rf_acute_bili,triage_tier,red_flags,recommended_tests,target_any_liver
+0.0423831638602026,0.2303834339736659,0.019424141303892084,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2924598348097152,0.6277621298017573,0.04831814275309059,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3241569129407106,0.6915894312268838,0.048607158708068,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.06725614917579824,0.25665278343057224,0.03343286990360361,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26854572733709675,0.4213458041411843,0.11873752698417289,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.033068795616457126,0.22886110483452868,0.013865715455809894,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.01687248512144511,0.1367777996742404,0.009653552578136614,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.020164991348222673,0.15993620444911794,0.010237388478204922,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.024999211506316246,0.18820921929140302,0.012054073771188743,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.2526364304788328,0.4468732905846995,0.10745797932449942,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.23831143289818554,0.442868217200747,0.11685330871029086,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.254929475165265,0.4214590656861775,0.12636921057373685,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2581451404542348,0.4389547667775259,0.11256132116119266,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.15554727724958356,0.37068224738725275,0.06049522548758099,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.23045181043266344,0.4572544871812789,0.11283687603878216,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26817639525130843,0.5338752743805164,0.10614342042550186,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2277674564603466,0.39173145654295943,0.11901581388823253,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03805501884619179,0.2043357983060142,0.01819716353023893,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.26195069493156853,0.3871879124165998,0.15504726588695822,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26195069493156853,0.3871879124165998,0.15504726588695822,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22761196056734573,0.5497184614651632,0.04530425147141087,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2710146181188261,0.5886361920247483,0.05739610440438852,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.4060946200702391,0.8148298529707276,0.045248481958226845,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.19368913766986634,0.46965196964854994,0.0798254101560763,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1980077924932936,0.5616667927568914,0.044348922857124565,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24211719525115943,0.3917969677989268,0.1376446130089995,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.24211719525115943,0.3917969677989268,0.1376446130089995,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.21408004778802614,0.40233374345648415,0.1018817912954178,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.03507038310464073,0.17579869310346863,0.021146225341709766,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.04506431196961251,0.259475740694171,0.016619947795244838,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.242314384738598,0.4330168392687979,0.10583961549858295,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1482776176346861,0.4252679060594676,0.07308949657289983,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.06492788887720463,0.3009726603184983,0.03761090939428981,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3563111178867577,0.8175528786956359,0.0424565041969985,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.3563111178867577,0.8175528786956359,0.0424565041969985,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.31233893695550596,0.5811212447111935,0.0776418833602719,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.016821273683940242,0.14136174762313308,0.009894721435415085,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.33103021252143383,0.6866963922298217,0.04560854051774447,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.261897358623572,0.4888543412067118,0.11061753146086768,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.38588595407208914,0.7318111949187763,0.06765648926932569,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.235490828483504,0.5341806824393127,0.08320275375256303,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2316163522572755,0.4209927252137502,0.09536124869422764,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3227754385720971,0.702780046387502,0.038392533781190404,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.22592380880767676,0.38317539790413246,0.13014778065431531,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.07478275771851718,0.3407427799887306,0.024958254296149562,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.25601852400953506,0.3965389254264294,0.12979714672418463,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.031215742796472698,0.23387535607313692,0.014257066706179978,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR",1
+0.2167633295776631,0.39757826835908616,0.10443401658259839,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.047334812397440626,0.29170994152514684,0.019967714530606556,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3071099052852838,0.5814144383692991,0.05799389667413848,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.02772148404743993,0.19046793097333026,0.015543669529243116,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.01837700126543747,0.14746507167475867,0.010245038887452295,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.24086567395144792,0.40140069360888875,0.11766602561202633,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.26039755821309823,0.39723502910127917,0.13623749565527893,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3103044139041384,0.5878874274191894,0.06018170607854888,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3103044139041384,0.5878874274191894,0.06018170607854888,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.07987580324260689,0.2685478626684712,0.03721294361437306,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.10382673033373996,0.3285413437846315,0.05524699435197882,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.21560962005657094,0.5617786042474742,0.057063160873867744,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.05535812455800891,0.2724293216831345,0.02775926170908602,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.01821215170602311,0.1447761215673731,0.010607975356416974,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.22758212449600607,0.4242737553965373,0.11626528619927576,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22758212449600607,0.4242737553965373,0.11626528619927576,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2233454988532187,0.4268994859193878,0.09194361608318584,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.24554887722036836,0.38820501615116737,0.14021820085497746,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3228954079314059,0.5990247310606702,0.08281410959074315,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.30260715957189516,0.5631365073367521,0.08907318268105115,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.252963818636673,0.6092751023606431,0.054667868809721645,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09389791585038161,0.40730223476799365,0.02942970323719218,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.11183851043077297,0.36344072372335945,0.05240560494857237,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24263646393225197,0.39938433616187,0.11978117762721616,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10174176247953792,0.33604229810650416,0.06347710840906343,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10643906157296938,0.3816043351061709,0.06083812462519186,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04715973667148624,0.25377789687803076,0.020977723027528535,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09438571431895461,0.30108754883161215,0.05243782174032339,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1374961291309279,0.4382849470130174,0.052382327967369594,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3914711058544438,0.7530791664355618,0.0570309827136901,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2834379567725528,0.6299611855800422,0.03705070098272093,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.029691220066495425,0.19645223377194984,0.013815692020742912,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.4155998625142079,0.8188097640606917,0.050524831236008004,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.34549871348847777,0.7063441934319612,0.051812270091197106,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.02466876282245331,0.15237083123332312,0.015071364655456332,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.029676628704031063,0.1889553938893768,0.017805744606317946,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.28568324869395295,0.4617171621607226,0.12895718366284023,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.08722886641899524,0.36239917570592706,0.028880051004995917,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12309368239975245,0.5332684403369266,0.025345187813936645,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.15813234746137061,0.3993320309343454,0.06190989435635997,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.25706617819658945,0.48930203631497315,0.10365898650899505,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.19996185571820743,0.521546100311827,0.04924162193500441,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2520489715662732,0.4035147832637877,0.12406521764099934,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.23335676003692188,0.403409933038709,0.11175461912087595,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.24099155555409413,0.41075623624039787,0.11037014887650379,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.24947945338255564,0.417155206819285,0.10952248395835475,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.27184891358341806,0.41420993765751984,0.1292937694812872,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2941229323457742,0.4432453564261825,0.13977405477105187,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1633705884912739,0.4849787270525817,0.059993874746367366,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.21800471981092415,0.3943619405676543,0.11034188084397091,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2360657146975353,0.40289856653004386,0.11303892725348201,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.25776384769187993,0.3959232961774272,0.1328184862048934,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25023426575350616,0.38499081244486755,0.14773031458965613,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09526687332180545,0.3406746326801978,0.03953359106186623,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.06993849666600101,0.3102500786780364,0.04511762956786281,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.0410977594260958,0.2630735180650512,0.01601111132569168,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel,1
+0.032984616704725966,0.22400118142890751,0.013914054577458625,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.12546604589246788,0.3238708347479773,0.07709922341613204,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2590749609864677,0.5157756157891333,0.06443424962557771,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.2590749609864677,0.5157756157891333,0.06443424962557771,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.17010013094475743,0.36514760542330366,0.09248585195789824,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.17010013094475743,0.36514760542330366,0.09248585195789824,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.16533744015405644,0.5636975739215634,0.03840536056808663,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.015783554490658002,0.127685336312358,0.010587111576735145,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.256948109769556,0.43317793749376676,0.11036697223851819,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.20536402409156893,0.5739049197879549,0.05161181612027206,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2320608400620881,0.4451321082433828,0.08840161570852127,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26061782312668846,0.4425957627471774,0.11445028147868382,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.344095579447779,0.7151700023214653,0.043911415167631244,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.2716027675574557,0.5843395532076988,0.0375853121419017,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2077705624115523,0.4037416331858571,0.09488803142026027,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.22711745093617225,0.40279319179989526,0.10987771288899748,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2669035982674279,0.4857233749326115,0.09126240207792974,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.30764467926098454,0.6920281866537441,0.04616333883678641,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3032068991825359,0.6912915271484815,0.04705971688666114,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3072054063117796,0.5513012939565842,0.10323907858395567,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.03642071931419787,0.22022217798439267,0.017058515578174678,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03686714481893154,0.23929413350714854,0.015211784920093674,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.26067121585786623,0.5888926340677406,0.08574712892763582,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.4300623041054752,0.8259481078580394,0.044893734271893124,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3231590356117232,0.6347250831555542,0.06749987978981864,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.29558850451009555,0.6633967494622219,0.03564120455685957,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.35653750215084,0.6667796480770685,0.0938803747417913,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3969970912776297,0.8095647819765199,0.04856625932891881,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.08770921584552062,0.3107742776312081,0.05575177238581474,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.02817982170567937,0.22201253484320618,0.012682859002984374,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.10202736114369715,0.3312152736343761,0.05182167630682217,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.046104196711054465,0.27030625389255714,0.018639026517772276,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1639148019244839,0.3918055825407925,0.07171556901863485,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.31539918205050654,0.6173495830251123,0.0744067774714576,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.25008462128851117,0.403007260363979,0.11396814329918457,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25008462128851117,0.403007260363979,0.11396814329918457,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10685352095812359,0.43122969259804955,0.02782919036126015,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.0712902320271824,0.29401260112787764,0.03467812802445391,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2620755844572835,0.45701542104278936,0.08779546263303128,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2744537210466892,0.42387920087141645,0.13484962303962403,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2744537210466892,0.42387920087141645,0.13484962303962403,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.30343344822221435,0.6472433082997291,0.0656111774658368,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.0800105428277783,0.324656367599655,0.04392853615495804,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.26177806628230105,0.5248177239682384,0.09486743009352858,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1335781387130312,0.49918534128220454,0.0322094450651973,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03858544861126215,0.2380901392885521,0.016417585813516995,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.11370260749421202,0.39776134151565046,0.03883270623240949,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.17828739734375743,0.4259841030451669,0.06981478868593818,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.06353385498034514,0.3054303890359084,0.03312703243581058,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04730765554057434,0.22980045616899808,0.030669057814338627,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.06869949552620244,0.29499234572352184,0.030371312107498848,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.23438102416456502,0.3874012051887684,0.10698454360994966,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.28777693480303634,0.5550658091182625,0.059424370613852216,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3106450942952108,0.5951592365712585,0.07223808647943004,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1858124799561997,0.3506736683156737,0.11614916278856813,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1858124799561997,0.3506736683156737,0.11614916278856813,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.18731483095287782,0.48677420920862624,0.048197315019630455,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2750660765825689,0.574619729935617,0.08538383619965836,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.34428689579357297,0.7084731735263674,0.05029746350545294,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3624168814103538,0.7810793951138855,0.047120797453325605,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.22711176039098882,0.46641412095857787,0.06843469937959498,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22711176039098882,0.46641412095857787,0.06843469937959498,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2794633231884398,0.45813053665853787,0.09955792332276588,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.12097826104006638,0.41514431955134756,0.034800130277143626,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3470203415123485,0.6313746640748402,0.09704049743449315,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.26122783202065897,0.6413564040019961,0.03546081848933941,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.287057464450785,0.692492981431212,0.03697994138262368,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2635916726217095,0.5280392238359145,0.09010747934728773,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.223460833259757,0.39275261794864974,0.11544341458873389,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2944465541087621,0.6812629557666287,0.03538096502101658,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.0740463766555139,0.3626397089436122,0.023780780178690827,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.0740463766555139,0.3626397089436122,0.023780780178690827,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07796542635548259,0.33995480061891437,0.026245471590056496,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.28112746880038775,0.482014754382387,0.1006088576632995,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2997259996920374,0.6726282080648613,0.03687498757595924,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.29703268037281405,0.6868053008435793,0.03609068267014429,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.32920023886912525,0.6787969095372717,0.044964940011810936,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.23845320114370533,0.5346956463785455,0.08343895725593461,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.26487730389879344,0.60639976437403,0.07300410672508059,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.26966575458137476,0.5673215864956483,0.09467580435414395,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.05214151055246975,0.2547932915556362,0.03158420292901732,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.048764156500307465,0.2679280385245774,0.01925587985352612,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2883989595891643,0.4640421086269592,0.13249969778596835,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2507074716396274,0.47694263885520344,0.09306454173294526,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.24059784506055693,0.39897597479369923,0.11668246240560176,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3369776440395536,0.7588699678716051,0.049586603599289736,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07774811340932145,0.3488493873651578,0.047518290112665576,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.34544441432979117,0.7160753513434075,0.05884182916943934,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.33671116514647625,0.6907636367726335,0.06172704719456941,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3617950864999464,0.7075384586092843,0.06689980561271577,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.09857142434425342,0.4074113337482976,0.039405708654584905,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2453770201792408,0.630481283093876,0.05796241543813473,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3090370474899152,0.6814239273691889,0.04110801658633987,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2966100963372241,0.5990560403136782,0.06527547205490887,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.01840443577797267,0.11612798206680075,0.013434124815114643,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.04860694154586638,0.25062681077046667,0.02652736395985973,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.27935526462981763,0.49787717031672335,0.09196578407818073,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.22609491898634454,0.5186174524091187,0.08630749671929323,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22609491898634454,0.5186174524091187,0.08630749671929323,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.018851396060652174,0.14314362408204104,0.011169792690799003,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.02084364158831877,0.15438408322013458,0.011502462790894308,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.031168731715817022,0.18949354229374044,0.016820421570212445,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.08650018292337595,0.32088827123501235,0.02447520879415932,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.30585523641460227,0.5340406609109558,0.08990257260970297,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.19513085631819943,0.38767632854432366,0.10184108468727028,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.26575733476889374,0.4157686457048831,0.13070615324269771,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03206612447553571,0.2231600453214249,0.013327660547603227,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.026141312689624285,0.18997864254762004,0.016660327393663226,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.2648063784232194,0.3979388159085291,0.13900864876619642,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2633904322355747,0.4863518082194048,0.10704649884968788,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.15291430032632172,0.4716119120978711,0.0405356448883991,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09494998374937684,0.3219057452753649,0.0342414199627064,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2096015533635953,0.3970513199547917,0.08816766063837844,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.0842568346536062,0.32632545665483836,0.03604195925656636,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.04314665209192446,0.2519021834492897,0.016337761597750303,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12604630875366765,0.432026148459003,0.05946613126156814,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.12775128968034222,0.37765060757121527,0.05862996214851661,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.11567751786078492,0.3327769126071266,0.06217044296374931,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.06598063658249022,0.3185089805700666,0.022553193605591305,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.16622812809195472,0.38194494261053347,0.06444306561979754,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.026632966595756903,0.20027981307914183,0.012002569943730392,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3639762893270109,0.7570858470600256,0.054213206930977934,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.16942335639445466,0.3640033972326059,0.10879977103221906,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.21007533892779173,0.38925890120173706,0.11623218994848318,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03583848986329915,0.258252018542026,0.013042899607577686,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07471381360042499,0.3527635503701949,0.026731769845137515,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.10406800987011021,0.42249102642772224,0.036092878619646135,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.29043220302580164,0.4635264010565551,0.12805114186829628,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24524688352689095,0.37695498875203615,0.1529782910692662,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.27706168471968906,0.39609828865605146,0.15743103209691134,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.293292793589952,0.6785902720989465,0.035227792056896336,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.13429955858452908,0.4266556079559576,0.04102621026665112,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2514371144849193,0.39106025623318313,0.1382649636582179,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.21096187622374443,0.46143899815215117,0.06955454615708362,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.03094953589914379,0.19747242915629742,0.014483013836087355,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.050647007951793,0.3151956164739579,0.014243437853930532,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2678350674589215,0.48716538555007277,0.11652907712591527,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.14339143472052623,0.32964987939261803,0.07665940376838398,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.1992945081312195,0.4137669879743961,0.1048910265793547,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.05277161933505717,0.27321659768193746,0.020355444282512694,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.05612232480062127,0.32518616246009857,0.018049139658020262,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1404345618080704,0.3307908382129434,0.09016696072997703,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10227638197151208,0.38528053305629373,0.04324085216044998,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26251622333628905,0.4620475655717722,0.1143754423288593,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.14283628680524857,0.3792297259977539,0.07995020061974299,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12880267789207156,0.42355533489874686,0.062602482116565,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1896633936600269,0.5484895208942533,0.04695391180231507,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.23727989691664894,0.7010984317447195,0.03976128635167094,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.23428198255155352,0.6201670155005332,0.043541795562776424,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.24975414273492075,0.5265453985389644,0.07111351326608414,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.016489105361951875,0.13181735136097547,0.010683471523726645,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.11978412350049056,0.5288254300250481,0.02199106154720742,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3526506005593633,0.700519645211632,0.04896155971089683,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.19473328347448435,0.5940004034520308,0.032850514371695734,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3240552118056008,0.598357391267905,0.07892781972358075,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04718488058673775,0.27258913731307344,0.01877903111162054,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2771613636757969,0.5733388425159175,0.05116798203093256,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.29792560721770306,0.5904492701581809,0.05596548884116828,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.28408476504311947,0.4886393571208178,0.109882807503286,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1272336727758209,0.4541541026105665,0.03599791684976343,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.05004438041422703,0.25808080246383447,0.023776277087356957,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2603845995268164,0.42946814236520225,0.1254612486405503,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.09185739366144445,0.3434676610309566,0.03338898255770747,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.23519227740296256,0.5370765362661367,0.07035146395028402,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03411845274761043,0.17767686096977314,0.018899952063282516,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.3060767602721218,0.6292949593331221,0.05250314842553779,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.02905918697039923,0.19239303049274453,0.01703405228501454,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.23392438697644521,0.40828237538882517,0.11340285743094719,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25433247156945493,0.38464796389835926,0.15057939797475217,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.29205589429606316,0.5835974816164937,0.0897820536314143,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.11410179336994675,0.31001707370808057,0.05338847303769276,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07693927653467535,0.2918347396923982,0.025907377713633137,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.038228806186336985,0.1998575424363288,0.01731102844932348,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.030578830912251997,0.2205155624321477,0.013439575407237348,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.29899880408541796,0.5740784860089628,0.09870767946011753,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.14310176917565015,0.3793838829470887,0.037172242043568976,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.05303302984976836,0.2344990275327407,0.02295542755574218,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.23992554004256944,0.4618359050022221,0.11500144191564317,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04670821103471501,0.24408899477108575,0.021440502051289643,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.058605715184681884,0.24076194639604173,0.031348034381242174,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.08618566050285603,0.3023605444451594,0.05553546590074907,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.1548160293308687,0.38182002416739363,0.05841808808490274,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.14978980165380426,0.5046396867988154,0.03834226397872918,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.035107677712859955,0.22388906779829276,0.01560517149729147,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.061720224721678436,0.22832672806709986,0.029613947226904382,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.10433743969975726,0.3385029587751629,0.03836424359435443,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.35266997686643586,0.7067199977065864,0.06372629346030229,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.20326077988784919,0.4116533143876996,0.07655940635224039,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09123013479457916,0.29628764925961026,0.039696205099837234,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.11554540393812587,0.34652144460733947,0.05511563414415935,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.055065626810931696,0.27191502408528545,0.02127640192501655,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel,0
+0.07130293022705075,0.3455524166558741,0.022797736081076946,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2171865723599633,0.4363744131321209,0.08962047101553045,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10580883221176789,0.3385884882672901,0.040654340160369555,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.020241339122463127,0.15665651001394995,0.010294448960270717,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.0364752833032463,0.23340283643139398,0.015083609462176344,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04252761424264172,0.28496123858284433,0.015276747342455578,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.11984203514582012,0.30572595138234704,0.056147153633842255,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.08286258893224073,0.39278700596067606,0.02554352738188004,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.18476953542322075,0.6658731690081371,0.031822755064930666,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09693574619552875,0.2773846026681348,0.04940165039649917,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.03033866329936328,0.20845832351972005,0.013098978233357289,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12287314833950119,0.3759176515695663,0.03773476025063313,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.22515535640691628,0.4008404134879586,0.11486564174960395,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09141791168327262,0.2864630023476298,0.05308350703999619,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.060778809617333306,0.2551171354740708,0.02580853996789298,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.21137546014349345,0.3821223001985112,0.11750184429590539,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10915017609771113,0.34488731658955096,0.0385951256963179,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22597737833169856,0.6611866314371504,0.0337368442781417,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.10668411573972553,0.28040422130795983,0.07446742355224804,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.025891197324995792,0.20032400514727056,0.011586715423506592,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.1778902686263932,0.3953465528554063,0.05932890620531165,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.020803080822071017,0.16091916324100958,0.01084388489658925,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.22980226367095896,0.3950762729133802,0.13224763843343296,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.13402886399048564,0.4165554992506383,0.05037572175867891,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.29782768384403413,0.43416908152948974,0.1444051904262924,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.05110701253799311,0.2651929584888607,0.023880283957916318,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.019306795119368836,0.14243691542214756,0.011748608017397185,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.07914262200658734,0.2946787509815791,0.04252702405843914,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09407071534103986,0.3722944811551845,0.025717412942545547,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.20564574681405878,0.5059395098100079,0.07007970138672719,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2854527867789511,0.6096578080589922,0.07518546250339861,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.10449988864231372,0.3075118389003546,0.0587093169972388,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.31340719219138286,0.5541313408735103,0.09620171558245309,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.03688867411061786,0.20920672758976394,0.017476783356135762,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR",0
+0.08860847188661891,0.350930517997176,0.04295275172974387,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.025411811239525052,0.1889136896652525,0.012740419810436185,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.2617193328524547,0.4914306932726712,0.10743960420924639,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3112329414786432,0.6043943723506426,0.10236850054645966,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.29139642431969137,0.5625338908284816,0.06037746024279942,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.019360299453458598,0.1471593443289853,0.01148041760488232,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.038313090798602734,0.25569365253827064,0.014459131288670673,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.03293484762057603,0.21689969562428796,0.01354562264357315,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3464307751596324,0.7054149317294164,0.05768509141734067,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3325074144444951,0.6010166874842131,0.08593165237113223,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.34394263281997867,0.6715847101506265,0.06728748332893936,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.29543261951441163,0.5723221333521135,0.09932757945332221,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.23704026725050167,0.4636345673282471,0.10687467353679538,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.24783411255749274,0.4786591710896782,0.08024097545455319,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.057474305027544616,0.3015829061018311,0.020923134155461723,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3113777274438737,0.5789373346487743,0.098560207642086,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.12650332710632545,0.3983030657417779,0.03772086370226585,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.30437743969973924,0.557477914807819,0.1024263923078452,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.03663927921188145,0.176725562571623,0.021234711636582037,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.31676132948175073,0.5322234564548397,0.10813999395019046,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1575026858483582,0.5418403898384625,0.039275078697568855,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.025353331070115795,0.18307686082400765,0.011978826629915828,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.29458104086646214,0.5765005059988563,0.10065820032140266,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.23768410965645625,0.5293738933501213,0.0916577181296326,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.048390800155993494,0.2603209743773504,0.019672639352309697,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25076556195068106,0.46392251737464607,0.0992380123271779,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04206088171409165,0.23596675632427505,0.017338731945136583,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.01909258663196611,0.1443181066316987,0.01029963895632634,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.13864530940035197,0.3200764209575098,0.07507916257851044,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.28404137986084804,0.5457248638072849,0.08941146840326966,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.113458348690288,0.3476551350063949,0.06425971624663834,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2517725968744711,0.42400363465838364,0.12888662753177174,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.10740612448190497,0.42988304454385,0.03337312963897432,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12996087543805007,0.35774958783807975,0.0681425389920485,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.08483096963984321,0.3339092407052516,0.04076228887718333,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.08687769815999216,0.2981350747342326,0.033664534395564896,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.12173763124438275,0.3384173550683793,0.06597349493245473,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.14513864433208573,0.37691077493165054,0.07540244880331429,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.09702499646296178,0.4124473219651043,0.030195788695794458,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3287737418822787,0.6261112429859995,0.08609591603323484,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.030147398965034263,0.21593286635661602,0.013034579637777535,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.035427677783972635,0.2226530310498265,0.014745099432734794,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22671484570099787,0.6625165030835092,0.033719872462310674,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.024727054182733806,0.18150892595812315,0.011807957472136567,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.09657286385979538,0.34252177791018296,0.03569938177160652,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.026366743578519432,0.2020210623452222,0.01196216653475202,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.03582408365092502,0.23096653399432276,0.01452085255514527,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2080661770069417,0.5151041332721131,0.04446410548773943,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.07647299644152507,0.3100494497764087,0.0327896066593171,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.01582253267688975,0.13749747838643583,0.009429415210801548,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.13815868283343305,0.3522582669732686,0.07365929433283121,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1296776589463874,0.3266125031520063,0.06580633258259119,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24889314890566921,0.4757319473402706,0.09304967223604964,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.19705404909160817,0.35642049227127365,0.13051524601410436,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.05830303555185913,0.2926028847722455,0.024326351634631357,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.02998397717366409,0.1780832732097284,0.017771025065270635,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.38341940002329034,0.7309349917592793,0.06500083581198017,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.08083020531212876,0.2797493254188732,0.03457766486719615,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.023070936016027714,0.1542955598578769,0.012612672079455683,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR",0
+0.07683839209194876,0.31119721535726974,0.029111110890573735,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.15114170037160915,0.3645817453876583,0.07389781857556299,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.16697074387919883,0.3646774547562356,0.0904313027360753,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.16061797121789162,0.3755356308839056,0.087787580163551,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.11938681161455458,0.341586276971679,0.04826667946050586,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.29198931375823095,0.5817095865895807,0.055882486691603644,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3554011702777482,0.6639861271649391,0.06566037465059095,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.262828651597091,0.5714124217771588,0.0904722625024004,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.05279696740039143,0.24566973030729564,0.027748472503226165,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.19191811071241677,0.4477306058752104,0.078271134373343,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.24078617007208106,0.40828750116134394,0.13216294707264561,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.15628915764206097,0.3723662304878668,0.07866280796982222,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.264532839030772,0.3968198722661603,0.1485206621434636,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04626681027239996,0.25908863045259267,0.01889367585851781,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.17719264918428548,0.3627056705999425,0.0992450924550414,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2724202029491172,0.40387012963093966,0.1522928539992322,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.06186520449231213,0.3013546026389742,0.025548534998683287,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.0242162074401404,0.1815944259974681,0.011784123103056151,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.02636462182417007,0.19832167723147526,0.012290309229011087,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12543483612950435,0.328116072808869,0.07466561681483465,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.30946189041243083,0.5678830612474854,0.07055063813897151,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.34397023239411945,0.6325705364061041,0.0718038689266717,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.32680323987416987,0.5611353940722712,0.0927167615940704,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2238020864587733,0.3974458713132403,0.11058914321118224,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25588629899199,0.7178748998245978,0.03917183310959992,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.2811778864847524,0.4768891754650744,0.08759170862413956,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.091791229792555,0.32403457259704094,0.05501366229511212,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.21076173318065755,0.5389895102637695,0.07508792541286224,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.35176813461183304,0.7634038963807811,0.050216215292025544,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.19886008386133772,0.4071591691164001,0.0935404594977023,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.12798155535146435,0.45970396765046484,0.030132522993953158,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3549723865405645,0.750355573652467,0.05268063041013554,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3841567468802441,0.7978599662127522,0.04051609715519653,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.33853590118020815,0.7614206650039758,0.03887653369385765,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.21454277268479122,0.40946344209987673,0.1196162156309904,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2249952251499345,0.4912670583531628,0.07865707636345126,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25020992432351624,0.5378040548404621,0.07424608155431542,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.028744997500270153,0.18881087652362505,0.014801901237394024,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.22284039040504533,0.400358883199474,0.09613138164583092,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2622651481655736,0.5392667280805163,0.10307865586134543,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.23172775569732926,0.37033785664966656,0.14641107965291994,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.02548458055173102,0.17196774839045212,0.013578508325246505,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.3000212837731185,0.6439975682872331,0.03854147670128592,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07025135596848922,0.2720642711416624,0.04293689444629853,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.033638205769886874,0.20205143565427564,0.017615112535488545,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.20393274250275784,0.39309288397771164,0.11547967445175807,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.061098502363869836,0.3057257231435737,0.020997007924280574,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.06930868909856232,0.3064667780732411,0.026847190555194585,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.02867972036207609,0.2170966229145453,0.012174115919822877,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.21932935239775964,0.4444595393153934,0.10254557220794382,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09238377342405785,0.28629746497702985,0.06024711288001455,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2066628054394145,0.4316986399522774,0.0779210992859818,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.028129444840897792,0.20209872230892548,0.01338746431998283,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.033763275196985,0.24346753740546692,0.013105157286671134,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.14587530050427133,0.5257234511957041,0.049885175536851165,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.31073520278285105,0.6232319190999701,0.05527733495038762,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.16319763734572507,0.3737861109953938,0.0802773496252649,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.10754807501870894,0.29111563999717543,0.06672977156667534,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.11446294341456989,0.4202151970174412,0.032209595217974944,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.13675042543231616,0.4330577636781635,0.06359092021974137,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3129823749962197,0.606543218115717,0.06648875004990763,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.04866171246210072,0.24138293102243913,0.025675484595912432,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.04131164496429292,0.2523306233205589,0.020165112040512155,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.31500812489927,0.6292912746033569,0.05556248830583678,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.12569913555449028,0.3583005568053085,0.05880348824343221,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22660520537967643,0.5997850317247808,0.036174367144163305,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1934898306085386,0.40497736866863965,0.09721277754998216,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.027224034212942436,0.16681858556326912,0.015254464910726826,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.022059665705745385,0.17960353958841418,0.011139531597051243,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.1783142250708201,0.34933818854396903,0.12056002533112165,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.19194318925162926,0.39771542788497843,0.10106110893410981,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.177020741320126,0.3993015217609289,0.05113506282068757,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2596678759948487,0.5847553006420032,0.05289213598324896,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.3834580181161481,0.778588470842807,0.05194797830159879,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.07952402657995512,0.4401271510178806,0.0166700705369762,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09170300096505776,0.24916799668396272,0.06123987789825959,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.0910543917168225,0.251123681117572,0.06015128171181597,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel,1
+0.13126787339058818,0.32316618520516527,0.06546015517151241,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.09909966263088438,0.3362160408794703,0.059732096415553236,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.022721890820641334,0.15379394697712362,0.014025953780660965,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.15333437728994864,0.34570616966670176,0.08451383467701823,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.22265380543528568,0.4431175988166098,0.10296523935197391,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.14962726355754993,0.39614640902929155,0.07543305273586488,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.16539617464978817,0.37072342886321946,0.07786525872685551,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.039584432384698415,0.20351402171080324,0.02449992684607068,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2355179821503155,0.5148875123238184,0.10059508538145695,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.043079907346207216,0.27153348683808365,0.01575413622881442,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24661766664189777,0.40657015508993904,0.10924306866422562,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3643955664912547,0.7345486550882099,0.05864111832156563,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",0
+0.07686856350885238,0.34675771127986693,0.03653761036273345,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.13282945290080947,0.3816783473618037,0.07431582923364773,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.24882058839996818,0.4367321104071257,0.108408571359248,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2202136763426425,0.3879783932454939,0.12116804841854198,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.12739945446242215,0.3827676623891729,0.044415974729660385,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24352339007419532,0.3950245786792675,0.12520334230607438,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.25418641848540713,0.3877817924567818,0.13768762890006014,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.16369687918085163,0.3820104165059045,0.07475605604455363,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.17531021600032215,0.41678615615645365,0.06151601286129424,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3018352278675843,0.5634064141554848,0.08316393802857752,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.028725681042707615,0.1942843067780331,0.014515527739667692,False,False,False,False,Normal,None,Routine Preventive Follow-Up,1
+0.2555984563007587,0.3921197030005755,0.13587919835053636,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.15628012082552947,0.3676914273601712,0.07687351963177572,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.06871938466587504,0.2684157681908641,0.03910692700717501,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.26524361504560057,0.558724210726621,0.07336297734906452,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.24640789908352997,0.4061388082643476,0.12930078959647714,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.25861653520533734,0.4972071077527835,0.074645743273737,False,False,True,False,Urgent,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.19545435950466675,0.41613349467895344,0.10124376282394561,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.24605660169362104,0.3972399422799337,0.12328637357234946,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07967216326294335,0.3116141904177722,0.04041552064376395,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.052471851616708705,0.3078469930068404,0.017677840921550066,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26522605351014694,0.456088503594902,0.1205155831788761,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.0327862109267706,0.22067369345609167,0.013878927537683099,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2782265768490344,0.4882435676057251,0.09319857151443821,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.35281970811944924,0.655449486234805,0.0802787778888131,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.30202482266819486,0.5425671152904507,0.09923662487105518,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.07376528618630152,0.29810663955848365,0.03595110897721904,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.31087912948439306,0.5809676390996908,0.058327408803749425,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.16141903605655822,0.46733022406153707,0.03653946212243641,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3053710370195342,0.5787218798819119,0.05650988323921531,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.30143418631399443,0.5808444521419458,0.05654432037468197,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.316354857003454,0.516187185951676,0.12032999491806277,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.29108624026521146,0.5849486403226172,0.05599862690769724,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.16891631157532977,0.40547731395887776,0.07036734560582922,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.15606301162948677,0.3528288214332347,0.0672181628731217,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3037958491913468,0.6391582417336503,0.06018311506747722,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1405733743582477,0.37705800069254203,0.08060595889454095,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.2064991618474673,0.4034523775495077,0.11075336157528581,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.21431722631717354,0.36778477021606926,0.1300084363612288,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.25963219549356176,0.4017766203345697,0.1343944697566819,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1305146195747664,0.31038975778111,0.08021849995980271,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.1380253775409141,0.38025204631686405,0.046874813517715636,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.30646571560692093,0.5472546047081025,0.09878104453595872,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.175658841703785,0.3976984948635679,0.07400630829169241,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2631093650603848,0.37760093283856705,0.16096226169549332,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.27459352526116165,0.465388874493718,0.09575073922378183,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.06313099693644643,0.26227972785175063,0.026267281600819602,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.032143934026140304,0.20196304830655076,0.018130444645559424,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.01869282656485555,0.1437301443672466,0.010411063438205654,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.16121961729221407,0.38893313505677435,0.05777144909158139,False,False,False,False,Monitor,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.30244957449370974,0.6070866753750424,0.055505207751178315,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2660577823231084,0.39774814878736836,0.1448594776695386,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.21986308546881744,0.43238885281700085,0.10173287876335413,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2479301287618851,0.429043457818193,0.10777809119761281,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.014276242907901344,0.11926867223946999,0.009024350398698748,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.2799116860971773,0.5735957668932483,0.05178007340696253,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1689591225282784,0.33569570360758505,0.11597465782787131,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.23062286607021476,0.39652829049465305,0.1159689320647543,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.28203297290348894,0.4472154200975176,0.1288038748847448,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.3026772611463505,0.6675496685895754,0.043362772276394,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.28527789497238787,0.5738933608692125,0.05303943588369197,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.19893581121578388,0.45866507237447424,0.061692281116525055,False,False,True,False,See a Doctor Soon,Young-Adult Unexplained Injury (Age<40),Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2677108234571007,0.42237392865696244,0.14038204114899136,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.22390747236143688,0.5496735650336021,0.0513746975784724,False,False,False,False,Urgent,None,FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.1098083574463341,0.26765596231312766,0.07390168782006125,False,False,False,False,Monitor,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.10593604181874078,0.3366807281147813,0.0523906749415464,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.21151788351819348,0.41978959883067046,0.09623939445425683,False,False,False,False,Urgent,None,HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.07137450908702468,0.2709598933526587,0.028329388504782997,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.35699523354657664,0.7625173623572389,0.04776779748713215,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.11804837126591552,0.3760746517399783,0.05108157406869163,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.15747764600744626,0.5073884018375702,0.03190895687724366,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3034061419029418,0.5769868929183772,0.05544869853385305,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.25735745086163625,0.5307169272909025,0.0571340655816293,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2939574102212124,0.5713665396915509,0.06676143044769235,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.22345406477309804,0.4787996398992993,0.08085396353377217,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.03104943328666248,0.18339447781571963,0.020033163443827485,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.10787611821195317,0.36292921138124234,0.05836276310246969,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2928442317704806,0.5617659507048581,0.05967070679966424,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2638398629098917,0.4922112427266862,0.10107076213853791,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.26785958278966965,0.4182009306049355,0.13564544915623278,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.09197895932734068,0.3240052564224659,0.050054296031184886,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.28830050680475705,0.45717879944058754,0.1313244805420367,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.25007634884320357,0.41744566344410755,0.11810116923396419,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2597755840039243,0.5659273920074548,0.04786626347453835,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.28938190571492234,0.5241432193394299,0.0972798914610237,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.30270423592369416,0.5805325841018231,0.09069013207966145,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2712913213510676,0.528483689062194,0.0906610689622726,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.23546864871675713,0.3674618391023769,0.152027902579774,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.027891316071323106,0.1787483054509905,0.017338758696729753,False,False,False,False,Normal,None,Routine Preventive Follow-Up,0
+0.3126485809863473,0.5802254065451062,0.05898937029623802,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.07658239316481015,0.2884922026941896,0.028421370318527837,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.27118029936724497,0.4925191420115433,0.10527807569637929,False,False,False,True,Urgent,Acute Bilirubin > 2.0,"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.295820634190726,0.5941467942757865,0.05623851004416117,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.3325923133500862,0.6809396477913554,0.06316488344832132,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.35736560302002945,0.6721227972438014,0.07865891458276816,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2519786463285632,0.3693434775518329,0.1562614594529999,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.27913049725476846,0.5818937682125478,0.050927911952511444,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.33595214105638327,0.6913697072576221,0.05955239636671918,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.29216947415304684,0.6150518744822211,0.05177259291545283,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.2580338622115306,0.5837805402764604,0.047639117534249376,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.30764932696433556,0.6198003128509328,0.05436459514425082,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; FibroScan Elastography; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.1659659630179311,0.5172664228068558,0.03175767220715288,False,False,True,True,Urgent,Acute Bilirubin > 2.0; Young-Adult Unexplained Injury (Age<40),"Fractionated Bilirubin, RUQ Ultrasound & PT/INR; Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound",1
+0.21559265450888676,0.4718206868863117,0.07399532873314779,False,False,False,False,Monitor,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0
+0.09429821414101236,0.3183050388483353,0.04042024922966117,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.2516616333605348,0.49856973268045707,0.09763247208583396,False,False,False,False,Urgent,None,FibroScan Elastography; HBsAg & Anti-HCV Serology; Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.07743712816645787,0.3218307211880712,0.032156546501086465,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,1
+0.031090738409717635,0.2209425369952174,0.013876168081016375,False,False,False,False,Monitor,None,Fasting Lipid/HbA1c Panel & Hepatic Ultrasound,0

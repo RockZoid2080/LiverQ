@@ -3,3 +3,6 @@ numpy==2.5.2
 scikit-learn==1.9.0
 lightgbm==4.7.0
 joblib==1.5.3
+catboost==1.2.10
+pennylane==0.45.1
+torch==2.13.0

@@ -147,3 +147,40 @@ This document records all data, schema, clinical-rule, and engineering decisions
   - **Clinical Baselines (`FIB-4`, `APRI`, `HSI`, `Raw ALT`):** Because raw clinical scores live on native scales exceeding `0.95` (e.g., `HSI` median ~38, `ALT` up to 338 U/L, `FIB-4` optimal `1.2373`), swept a 200-point empirical quantile grid (`5th` to `99th` percentile) on `nhanes_train.csv` in native score units.
 - **`Positives` Column Definition:** Recorded `Positives = int(y_true.sum())` (ground-truth positive count in each evaluated dataset/valid-subset, e.g., `474` for `HSI` on `nhanes_test` due to 15 missing BMI rows vs. `478` for LightGBM; `74` for `Raw ALT` on `uci_hcv_external` due to 1 missing ALT row vs. `75` for LightGBM).
 - **Outputs:** Generated `results/fibrosis_metrics.csv`, `results/masld_metrics.csv`, `results/viral_hep_metrics.csv`, and `results/per_disease_tables.txt`.
+
+---
+
+## 9. Calibrated CatBoost & Hybrid Quantum-Classical NN (`src/train_catboost_and_hqnn.py`)
+
+### 9.1 Calibrated CatBoost (`models/classical_catboost/`)
+- **Training & Calibration:** Trained three 5-fold stratified `CalibratedClassifierCV(method='sigmoid')` `CatBoostClassifier` models (`iterations=500`, `learning_rate=0.04`, `depth=6`, `l2_leaf_reg=3.0`, `scale_pos_weight = n_neg / n_pos`, `nan_mode='Min'`) on the raw 17-feature set (`nhanes_train.csv`), preserving native `NaN` handling.
+- **OOF Thresholds:** Extracted fold-level OOF probabilities from `calibrated_classifiers_` and tuned F1-optimal thresholds (`0.05..0.95`): `target_fibrosis = 0.20`, `target_masld = 0.33`, `target_viral_hep = 0.13`.
+
+### 9.2 Hybrid Quantum-Classical Neural Network (`models/hybrid_qnn/`)
+- **Architecture:** `SimpleImputer(strategy='median') -> StandardScaler -> MLP(17 -> 16 -> ReLU -> Dropout(0.1) -> 4 -> Tanh)` rescaled from `[-1, 1]` to `[0, pi]` via `0.5 * pi * (tanh(z) + 1)` -> PennyLane 4-qubit `default.qubit` (`AngleEmbedding(rotation='Y')` + 2 `StronglyEntanglingLayers`, `PauliZ` expvals, `diff_method='backprop'`) -> `Linear(4, 3)` joint logit head.
+- **Training & Leak-Free Calibration:** Trained for 40 epochs per fold (`batch_size=256`, `AdamW(lr=5e-3, weight_decay=1e-3)`, `CosineAnnealingLR`, `BCEWithLogitsLoss(pos_weight=n_neg/n_pos)`), selecting the best checkpoint per fold by mean validation AUROC across the 3 diseases. Collected 5-fold validation logits, generated leak-free nested OOF Platt-calibrated probabilities via `cross_val_predict(LogisticRegression(), ...)` for threshold tuning (`target_fibrosis = 0.22`, `target_masld = 0.28`, `target_viral_hep = 0.09`), and fitted final per-disease Platt `LogisticRegression` calibrators on the validation logits.
+- **External Generalization Insight:** On external cohorts missing `platelets`/`bmi`/`ggt` (`uci_hcv_external.csv` and `ilpd_external.csv`), median imputation + smooth quantum-classical representations kept probabilities well-calibrated under domain shift (`Hybrid QNN raw` achieved `0.8529` AUROC / `0.5630` F1 on UCI HCV viral hepatitis and `0.8086` F1 / `0.8582` recall on ILPD any-liver screening), whereas GBDT tree `NaN` routing shifted probabilities below NHANES thresholds on viral hepatitis and ILPD.
+
+### 9.3 Idempotent Metric Appending
+- Updated `results/fibrosis_metrics.csv`, `results/masld_metrics.csv`, and `results/viral_hep_metrics.csv` idempotently (filtering out prior `CatBoost raw` / `Hybrid QNN raw` rows before appending) and saved the full comparison text to `results/all_models_comparison.txt`.
+
+---
+
+## 10. Parameter-Matched Classical MLP Control (`src/train_classical_mlp_control.py`)
+
+- **Exact Parameter Parity (`395` Trainable Parameters):**
+  - `HybridQNN` has `395` parameters: `Linear(17, 16)` (`288`) + `Linear(16, 4)` (`68`) + `2 x 4 x 3` quantum variational angles (`24`) + `Linear(4, 3)` (`15`).
+  - `ClassicalMLPControl` replaces only the 24-parameter quantum layer with `Linear(4, 4, bias=False)` (`16` params) + `LayerNorm(4)` (`8` params) + `Tanh()`, totaling **exact `395` parameters** (asserted programmatically against `models/hybrid_qnn/hqnn_fold_0.pt`).
+- **Training & Calibration Parity:** Reused the identical 5-fold stratified split, per-fold `SimpleImputer(strategy='median')` + `StandardScaler`, `BCEWithLogitsLoss(pos_weight=n_neg/n_pos)`, `AdamW(lr=5e-3, weight_decay=1e-3)`, `CosineAnnealingLR(T_max=40)`, best mean validation AUROC checkpointing, and nested OOF Platt calibration (`tau*`: Fibrosis `0.17`, MASLD `0.28`, Viral Hep `0.10`).
+- **Ablation Conclusion:** `ClassicalMLPControl` reproduces the same external robustness as `HybridQNN` (`0.5620` F1 / `0.9250` AUROC on UCI HCV Fibrosis; `0.5444` F1 / `0.8497` AUROC on UCI HCV Viral Hepatitis; `0.8057` F1 / `0.7069` AUROC on ILPD), demonstrating that the external-validation advantage over GBDTs arises from median imputation + standardization + smooth joint multi-task neural representations rather than the quantum circuit itself.
+
+---
+
+## 11. Four-Tier Clinical Triage Engine (`src/triage_engine.py`)
+
+- **Model Backend Selection:** Evaluated both `models/classical_lgbm/` (best internal discrimination on complete NHANES panels) and `models/hybrid_qnn/` (best external generalization under missing labs in `ilpd_external.csv`, capturing **96.2%** of true liver disease cases out of `Normal` vs. 80.0% for LightGBM). Saved patient-level triage outputs for both (`triage_predictions_nhanes_test.csv` via LightGBM and `triage_predictions_ilpd_external.csv` via Hybrid QNN).
+- **Deterministic Red-Flag Rules:**
+  - `Acute Bilirubin > 2.0` mg/dL → `Urgent` (`Fractionated Bilirubin, RUQ Ultrasound & PT/INR`).
+  - `Cholestatic / PBC Pattern` (`alp > 120` & `ggt > 60`, flagged specifically for female age 40–70) → at least `See a Doctor Soon` (`AMA/ANA Autoimmune Panel & RUQ Ultrasound`).
+  - `Young-Adult Unexplained Injury` (`age < 40`, `ast > 40` or `alt > 40`, and `p_viral_hep < tau_viral`) → `See a Doctor Soon` (escalates to `Urgent` if `ast > 120` or `alt > 120`; `Ceruloplasmin/Copper & AMA/ANA Autoimmune Panel`).
+- **4-Tier Escalation & Confirmatory Tests:** Mapped patients into `Normal`, `Monitor`, `See a Doctor Soon`, and `Urgent` using frozen OOF thresholds ($\tau^*$) plus multi-head convergence ($\ge 2$ positive heads $\to$ `Urgent`), emitting deduplicated confirmatory tests (`FibroScan Elastography`, `HBsAg & Anti-HCV Serology`, `Fasting Lipid/HbA1c Panel & Hepatic Ultrasound`, `AMA/ANA Autoimmune Panel`, `Ceruloplasmin/Copper`, `Fractionated Bilirubin, RUQ Ultrasound & PT/INR`).

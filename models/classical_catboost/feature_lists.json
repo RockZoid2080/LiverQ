@@ -1,0 +1,41 @@
+{
+  "features": [
+    "age",
+    "is_male",
+    "ast",
+    "alt",
+    "alp",
+    "ggt",
+    "total_bilirubin",
+    "albumin",
+    "total_protein",
+    "platelets",
+    "bmi",
+    "waist",
+    "hba1c",
+    "triglycerides",
+    "diabetes",
+    "alc_freq",
+    "alc_drinks"
+  ],
+  "calibration_method": "sigmoid",
+  "cv_folds": 5,
+  "random_state": 42,
+  "models": {
+    "target_fibrosis": {
+      "file": "catboost_raw_target_fibrosis.joblib",
+      "scale_pos_weight": 8.962,
+      "oof_auroc": 0.8151
+    },
+    "target_masld": {
+      "file": "catboost_raw_target_masld.joblib",
+      "scale_pos_weight": 2.0199,
+      "oof_auroc": 0.8678
+    },
+    "target_viral_hep": {
+      "file": "catboost_raw_target_viral_hep.joblib",
+      "scale_pos_weight": 35.2767,
+      "oof_auroc": 0.7047
+    }
+  }
+}

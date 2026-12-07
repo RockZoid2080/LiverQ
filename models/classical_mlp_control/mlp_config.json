@@ -1,0 +1,34 @@
+{
+  "features": [
+    "age",
+    "is_male",
+    "ast",
+    "alt",
+    "alp",
+    "ggt",
+    "total_bilirubin",
+    "albumin",
+    "total_protein",
+    "platelets",
+    "bmi",
+    "waist",
+    "hba1c",
+    "triglycerides",
+    "diabetes",
+    "alc_freq",
+    "alc_drinks"
+  ],
+  "targets": [
+    "target_fibrosis",
+    "target_masld",
+    "target_viral_hep"
+  ],
+  "architecture": "17 -> 16 (ReLU, Dropout 0.1) -> 4 (Tanh) -> Linear(4,4,no_bias)+LayerNorm(4)+Tanh -> Linear(4,3)",
+  "trainable_params": 395,
+  "epochs": 40,
+  "batch_size": 256,
+  "lr": 0.005,
+  "weight_decay": 0.001,
+  "cv_folds": 5,
+  "random_state": 42
+}
