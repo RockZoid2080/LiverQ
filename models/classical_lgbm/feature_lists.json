@@ -1,0 +1,93 @@
+{
+  "calibration_method": "sigmoid",
+  "cv_folds": 5,
+  "random_state": 42,
+  "feature_sets": {
+    "raw": [
+      "age",
+      "is_male",
+      "ast",
+      "alt",
+      "alp",
+      "ggt",
+      "total_bilirubin",
+      "albumin",
+      "total_protein",
+      "platelets",
+      "bmi",
+      "waist",
+      "hba1c",
+      "triglycerides",
+      "diabetes",
+      "alc_freq",
+      "alc_drinks"
+    ],
+    "raw_plus_ratios": [
+      "age",
+      "is_male",
+      "ast",
+      "alt",
+      "alp",
+      "ggt",
+      "total_bilirubin",
+      "albumin",
+      "total_protein",
+      "platelets",
+      "bmi",
+      "waist",
+      "hba1c",
+      "triglycerides",
+      "diabetes",
+      "alc_freq",
+      "alc_drinks",
+      "FIB4",
+      "APRI",
+      "HSI",
+      "ast_alt_ratio"
+    ]
+  },
+  "models": {
+    "raw:target_fibrosis": {
+      "file": "lgbm_raw_target_fibrosis.joblib",
+      "feature_set": "raw",
+      "target": "target_fibrosis",
+      "n_features": 17,
+      "scale_pos_weight": 8.962
+    },
+    "raw:target_masld": {
+      "file": "lgbm_raw_target_masld.joblib",
+      "feature_set": "raw",
+      "target": "target_masld",
+      "n_features": 17,
+      "scale_pos_weight": 2.0199
+    },
+    "raw:target_viral_hep": {
+      "file": "lgbm_raw_target_viral_hep.joblib",
+      "feature_set": "raw",
+      "target": "target_viral_hep",
+      "n_features": 17,
+      "scale_pos_weight": 35.2767
+    },
+    "raw_plus_ratios:target_fibrosis": {
+      "file": "lgbm_raw_plus_ratios_target_fibrosis.joblib",
+      "feature_set": "raw_plus_ratios",
+      "target": "target_fibrosis",
+      "n_features": 21,
+      "scale_pos_weight": 8.962
+    },
+    "raw_plus_ratios:target_masld": {
+      "file": "lgbm_raw_plus_ratios_target_masld.joblib",
+      "feature_set": "raw_plus_ratios",
+      "target": "target_masld",
+      "n_features": 21,
+      "scale_pos_weight": 2.0199
+    },
+    "raw_plus_ratios:target_viral_hep": {
+      "file": "lgbm_raw_plus_ratios_target_viral_hep.joblib",
+      "feature_set": "raw_plus_ratios",
+      "target": "target_viral_hep",
+      "n_features": 21,
+      "scale_pos_weight": 35.2767
+    }
+  }
+}

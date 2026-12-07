@@ -1,0 +1,28 @@
+=== FIBROSIS METRICS (results/fibrosis_metrics.csv) ===
+                   Model          Dataset  Threshold  Precision  Recall     F1     F2  AUROC  PR_AUC  Positives
+                   FIB-4      nhanes_test     1.2373     0.1679  0.4828 0.2491 0.3511 0.6497  0.2092        145
+                    APRI      nhanes_test     0.3780     0.2548  0.2759 0.2649 0.2714 0.6486  0.2432        145
+            LightGBM raw      nhanes_test     0.2300     0.3862  0.5034 0.4371 0.4746 0.8171  0.4236        145
+            LightGBM raw uci_hcv_external     0.2300     0.2857  0.9412 0.4384 0.6452 0.9231  0.5377         51
+LightGBM raw_plus_ratios      nhanes_test     0.2100     0.3793  0.5310 0.4425 0.4917 0.8150  0.4311        145
+LightGBM raw_plus_ratios uci_hcv_external     0.2100     0.5909  0.2549 0.3562 0.2876 0.8687  0.4568         51
+
+=== MASLD METRICS (results/masld_metrics.csv) ===
+                   Model     Dataset  Threshold  Precision  Recall     F1     F2  AUROC  PR_AUC  Positives
+                     HSI nhanes_test    38.2433     0.5525  0.7996 0.6534 0.7339 0.8132  0.6355        474
+            LightGBM raw nhanes_test     0.3700     0.6328  0.7678 0.6938 0.7364 0.8583  0.7321        478
+LightGBM raw_plus_ratios nhanes_test     0.3300     0.6022  0.8013 0.6876 0.7516 0.8588  0.7336        478
+
+=== VIRAL HEPATITIS METRICS (results/viral_hep_metrics.csv) ===
+                   Model          Dataset  Threshold  Precision  Recall     F1     F2  AUROC  PR_AUC  Positives
+                 Raw ALT      nhanes_test    56.1245     0.0968  0.1500 0.1176 0.1351 0.7084  0.0900         40
+                 Raw ALT uci_hcv_external    56.1245     0.3784  0.1892 0.2523 0.2102 0.3954  0.2028         74
+            LightGBM raw      nhanes_test     0.1200     0.3077  0.2000 0.2424 0.2151 0.7980  0.2072         40
+            LightGBM raw uci_hcv_external     0.1200     0.7500  0.0400 0.0759 0.0493 0.7612  0.3999         75
+LightGBM raw_plus_ratios      nhanes_test     0.1400     0.3810  0.2000 0.2623 0.2210 0.8242  0.2355         40
+LightGBM raw_plus_ratios uci_hcv_external     0.1400     0.0000  0.0000 0.0000 0.0000 0.7064  0.3197         75
+
+=== SUPPLEMENTAL: ILPD ANY-LIVER SCREENING (any head >= frozen tau*) ===
+                              Model       Dataset  Threshold  Precision  Recall     F1     F2  AUROC  PR_AUC  Positives
+            LightGBM max-head (raw) ilpd_external     0.1200     0.8860  0.4856 0.6273 0.5338 0.7093  0.8539        416
+LightGBM max-head (raw_plus_ratios) ilpd_external     0.1400     0.0000  0.0000 0.0000 0.0000 0.6931  0.8298        416

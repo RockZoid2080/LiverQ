@@ -1,0 +1,8 @@
+services:
+  preprocess:
+    build: .
+    image: liverq:latest
+    container_name: liverq-preprocess
+    volumes:
+      - ./data:/app/data
+    command: python src/preprocess.py
